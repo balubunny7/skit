@@ -39,7 +39,7 @@ const segments = [
         title: "SCENE 01",
         highlight: "OLD GENERATION vs NEW GENERATION",
         subtitle: "THE VILLAGE MEETING PLACE",
-        background: "assets/images/audio/backgrounds/village-opening.png"
+        background:"village-opening.png"
     },
 
     /* RAMARAO */
@@ -49,7 +49,7 @@ const segments = [
         character: "RAMARAO",
         realName: "Ch.Pardha Saradhi",
         title: "THE VOICE OF TRADITION",
-        photo: "assets/images/ramarao.jpeg",
+        photo: "ramarao.jpeg",
         description: "The respected village grandfather"
     },
 
@@ -58,7 +58,7 @@ const segments = [
         character: "RAMARAO",
         title: "A GRANDFATHER'S QUESTION",
         description: "A traditional village elder notices Chintu is totally in his mobile phone and asks him to bring water.",
-        background: "assets/images/audio/backgrounds/rachabanda-meeting.png",
+        background: "rachabanda-meeting.png",
         visual: "📱"
     },
 
@@ -69,7 +69,7 @@ const segments = [
         character: "CHINTU",
         realName: "V.Harshith",
         title: "THE SOCIAL MEDIA STAR",
-        photo: "assets/images/chintu.jpeg",
+        photo: "chintu.jpeg",
         description: "A youngster fascinated by trending reels"
     },
 
@@ -78,7 +78,7 @@ const segments = [
         character: "CHINTU",
         title: "THE WORLD OF REELS",
         description: "Trending videos, dance challenges, social media and the dream of reaching one million views.",
-        background: "assets/images/audio/backgrounds/mobile-gaming-reels.png",
+        background: "mobile-gaming-reels.png",
         visual: "▶"
     },
 
@@ -98,7 +98,7 @@ const segments = [
         character: "SURI BABU",
         title: "THE GENERATION GAP",
         description: "Traditional ideas about education, graduation and bank jobs compared with modern mobile gaming.",
-        background: "assets/images/audio/backgrounds/elders-vs-youth.png",
+        background: "elders-vs-youth.png",
         visual: "📚"
     },
 
@@ -109,7 +109,7 @@ const segments = [
         character: "BUNNY",
         realName: "Bheswanth",
         title: "THE ESPORTS PLAYER",
-        photo: "assets/images/bunny.jpeg",
+        photo: "bunny.jpeg",
         description: "An online gamer who sees gaming as a competition"
     },
 
@@ -118,7 +118,7 @@ const segments = [
         character: "BUNNY",
         title: "BEYOND GAMING",
         description: "An esports tournament, competitive gaming and prize money.",
-        background: "assets/images/audio/backgrounds/mobile-gaming-reels.png",
+        background: "mobile-gaming-reels.png",
         visual: "🎮"
     },
 
@@ -129,7 +129,7 @@ const segments = [
         character: "SUBBAYYA",
         realName: "Vijesh",
         title: "THE VILLAGE TRADITIONALIST",
-        photo: "assets/images/subayya.jpeg",
+        photo: "subayya.jpeg",
         description: "A village elder who believes in traditional methods"
     },
 
@@ -138,7 +138,7 @@ const segments = [
         character: "SUBBAYYA",
         title: "THE VALUE OF HARD WORK",
         description: "Traditional farming, ploughing fields and the importance of physical effort.",
-        background: "assets/images/audio/backgrounds/traditional-farming.png",
+        background: "traditional-farming.png",
         visual: "🌾"
     },
 
@@ -158,7 +158,7 @@ const segments = [
         character: "MANOJ",
         title: "FARMING MEETS TECHNOLOGY",
         description: "Agricultural drones spraying crops and modern methods that can reduce costs and improve yields.",
-        background: "assets/images/audio/backgrounds/modern-drone-farming.png",
+        background: "modern-drone-farming.png",
         visual: "🚁"
     },
 
@@ -169,7 +169,7 @@ const segments = [
         character: "GOVINDU",
         realName: "T.Pavan",
         title: "THE TRADITIONAL FARMER",
-        photo: "assets/images/govindu.jpeg",
+        photo: "govindu.jpeg",
         description: "A farmer with years of practical experience"
     },
 
@@ -178,7 +178,7 @@ const segments = [
         character: "GOVINDU",
         title: "THE SOUL OF THE SOIL",
         description: "Farmland, soil, crops and a traditional farmer defending his experience.",
-        background: "assets/images/audio/backgrounds/traditional-farming.png",
+        background: "traditional-farming.png",
         visual: "🌱"
     },
 
@@ -198,7 +198,7 @@ const segments = [
         character: "NARAYANA",
         title: "MEMORIES OF THE PAST",
         description: "A nostalgic village atmosphere showing how life was in earlier generations.",
-        background: "assets/backgrounds/village-old-memories.png",
+        background: "village-old-memories.png",
         visual: "🕰️"
     },
 
@@ -209,7 +209,7 @@ const segments = [
         character: "ARAVIND",
         realName: "Chaithanya",
         title: "THE COMEDY INTERRUPTER",
-        photo: "assets/images/aravind.jpeg",
+        photo: "aravind.jpeg",
         description: "The youngster who enters conversations with jokes"
     },
 
@@ -218,7 +218,7 @@ const segments = [
         character: "ARAVIND",
         title: "A COMEDIC INTERRUPTION",
         description: "A humorous smartphone joke followed by the villagers laughing.",
-        background: "assets/images/audio/backgrounds/village-debate.png",
+        background: "village-debate.png",
         visual: "😂"
     },
 
@@ -229,7 +229,7 @@ const segments = [
         character: "AKHIL",
         realName: "Y. Asrith",
         title: "THE YOUNG LEADER",
-        photo: "assets/images/akhil.jpeg",
+        photo: "akhil.jpeg",
         description: "A confident youngster with leadership qualities and knowledge of technology"
     },
 
@@ -238,7 +238,7 @@ const segments = [
         character: "AKHIL",
         title: "A NEW WAY OF THINKING",
         description: "Young people using modern technology confidently while the elders watch.",
-        background: "assets/images/audio/backgrounds/youth-technology.png",
+        background: "youth-technology.png",
         visual: "💡"
     },
 
@@ -249,7 +249,7 @@ const segments = [
         character: "CHALAPATHI",
         realName: "P.Pavan",
         title: "THE MAN WITH THE LEDGER",
-        photo: "assets/images/chalapathi.jpeg",
+        photo: "chalapathi.jpeg",
         description: "The powerful cooperative society president whose records become important to the village"
     },
 
@@ -258,7 +258,7 @@ const segments = [
         character: "CHALAPATHI",
         title: "THE FINAL WARNING",
         description: "Online loans, credit cards and the decision to restrict the youngsters' phone use.",
-        background: "assets/images/audio/backgrounds/village-debate.png",
+        background: "village-debate.png",
         visual: "📵"
     },
 
@@ -272,7 +272,7 @@ const segments = [
         title: "SCENE 02",
         highlight: "THE CYBER CRISIS",
         subtitle: "WHEN THE VILLAGE FACES A DIGITAL DISASTER",
-        background: "assets/images/audio/backgrounds/cyber-crisis.png"
+        background: "cyber-crisis.png"
     },
 
     /* RANGADU */
@@ -282,7 +282,7 @@ const segments = [
         character: "RANGADU",
         realName: "D.Yeswanth",
         title: "THE MESSENGER",
-        photo: "assets/images/rangadu.jpeg",
+        photo: "rangadu.jpeg",
         description: "The village worker who carries information between generations"
     },
 
@@ -292,7 +292,7 @@ const segments = [
         title: "AN URGENT WARNING",
         description: "A worried village messenger runs towards the elders with shocking news.",
         visual: "🚨",
-        background:"assets/images/audio/backgrounds/rangadu-emergency.png",
+        background:"rangadu-emergency.png",
     },
 
     {
@@ -301,7 +301,7 @@ const segments = [
         title: "WHAT HAS HAPPENED?",
         description: "The cooperative society president reacts with confusion and concern.",
         visual: "❗",
-        background:"assets/images/audio/backgrounds/missing-money.png", 
+        background:"missing-money.png", 
     },
 
     {
@@ -318,7 +318,7 @@ const segments = [
         title: "A SHOCKING LOSS",
         description: "The elders worry about their pension money and the farmers' savings.",
         visual: "😟",
-        background:"assets/images/audio/backgrounds/village-panic.png",
+        background:"village-panic.png",
     },
 
     {
@@ -327,7 +327,7 @@ const segments = [
         title: "THE SUSPICIOUS MESSAGE",
         description: "A computer screen showing a suspicious message and an online account problem.",
         visual: "💻",
-        background:"assets/images/audio/backgrounds/suspicious-message.png",
+        background:"suspicious-message.png",
     },
 
     {
@@ -336,7 +336,7 @@ const segments = [
         title: "A FARMER'S DOUBLE LOSS",
         description: "Failed crops, fake seeds and the financial difficulties faced by farmers.",
         visual: "🥀",
-        background:"assets/images/audio/backgrounds/farmers-double-loss.png",
+        background:"farmers-double-loss.png",
     },
 
     {
@@ -345,7 +345,7 @@ const segments = [
         title: "A SOLUTION THROUGH TEAMWORK",
         description: "The young leader steps forward and explains that technology and experience can solve the problem together.",
         visual: "🤝",
-        background:"assets/images/audio/backgrounds/teamwork-solution.png",
+        background:"teamwork-solution.png",
     },
 
     {
@@ -354,7 +354,7 @@ const segments = [
         title: "CAN YOU REALLY DO IT?",
         description: "The father questions whether the youngsters understand banking.",
         visual: "❓",
-        background:"assets/images/audio/backgrounds/generation-challenge.png",
+        background:"/generation-challenge.png",
     },
 
     /* VASU */
@@ -374,7 +374,7 @@ const segments = [
         title: "THE POWER OF OLD RECORDS",
         description: "Vasu explains that Chalapathi has the old bank account records and payment details.",
         visual: "📋",
-        background:"assets/images/audio/backgrounds/old-ledger.png",
+        background:"old-ledger.png",
     },
 
     {
@@ -383,7 +383,7 @@ const segments = [
         title: "THE PLAN BEGINS",
         description: "Chalapathi is asked to bring his diary while Kiran prepares his laptop.",
         visual: "💻",
-        background:"assets/images/audio/backgrounds/investigation-plan.png",
+        background:"investigation-plan.png",
     },
 
 
@@ -396,7 +396,7 @@ const segments = [
         title: "SCENE 03",
         highlight: "THE POWER OF TWO GENERATIONS",
         subtitle: "EXPERIENCE AND TECHNOLOGY UNITED",
-        background: "assets/images/audio/backgrounds/scene3-unity.png"
+        background: "scene3-unity.png"
     },
 
     /* KIRAN */
@@ -406,7 +406,7 @@ const segments = [
         character: "KIRAN",
         realName: "Y.Geethik",
         title: "THE CODING MIND",
-        photo: "assets/images/kiran.jpeg",
+        photo: "kiran.jpeg",
         description: "A young app developer with a coding mindset"
     },
 
@@ -416,7 +416,7 @@ const segments = [
         title: "THE DIGITAL INVESTIGATION",
         description: "Kiran opens his laptop and begins examining the cooperative society account details.",
         visual: "⌨️",
-        background:"assets/images/audio/backgrounds/kiran-investigation.png",
+        background:"kiran-investigation.png",
     },
 
     {
@@ -425,7 +425,7 @@ const segments = [
         title: "THE OLD DIARY",
         description: "Chalapathi opens his carefully maintained diary and shares the account numbers.",
         visual: "📖",
-        background:"assets/images/audio/backgrounds/old-diary-records.png",
+        background:"old-diary-records.png",
     },
 
     {
@@ -434,7 +434,7 @@ const segments = [
         title: "CONNECTING THE RECORDS",
         description: "Old account records are compared with digital transaction information to identify the suspicious transfers.",
         visual: "🔍",
-        background:"assets/images/audio/backgrounds/tracking-transactions.png",
+        background:"tracking-transactions.png",
     },
 
     {
@@ -443,7 +443,7 @@ const segments = [
         title: "THE BANK CONNECTION",
         description: "Akhil asks Suri Babu to contact the bank manager and request an account freeze.",
         visual: "📞",
-        background:"assets/images/audio/backgrounds/bank-investigation-clue.png",
+        background:"bank-investigation-clue.png",
     },
 
     {
@@ -452,7 +452,7 @@ const segments = [
         title: "THE IMPORTANT PHONE CALL",
         description: "Suri Babu speaks to the bank manager and requests that the affected accounts be frozen.",
         visual: "☎️",
-        background:"assets/images/audio/backgrounds/digital-bank-security.png",
+        background:"digital-bank-security.png",
     },
 
     {
@@ -461,7 +461,7 @@ const segments = [
         title: "THE BREAKTHROUGH",
         description: "Kiran announces that the hacker's location has been found and the information has been shared with cybercrime police.",
         visual: "📡",
-        background:"assets/images/audio/backgrounds/police-investigation.png",
+        background:"police-investigation.png",
     },
 
     {
@@ -470,7 +470,7 @@ const segments = [
         title: "₹10 LAKHS RECOVERED!",
         description: "The missing money returns to the village society account. The farmers celebrate.",
         visual: "🎉",
-        background:"assets/images/audio/backgrounds/money-recovered.png",
+        background:"money-recovered.png",
     },
 
     {
@@ -479,7 +479,7 @@ const segments = [
         title: "A NEW FARMING FUTURE",
         description: "Manoj introduces agricultural technology and government-certified seeds at affordable prices.",
         visual: "🌾",
-        background:"assets/images/audio/backgrounds/farming-teamwork.png",
+        background:"farming-teamwork.png",
     },
 
     {
@@ -488,7 +488,7 @@ const segments = [
         title: "EXPERIENCE MEETS INNOVATION",
         description: "Govindu shares his forty years of farming experience with Manoj.",
         visual: "🤝",
-        background:"assets/images/audio/backgrounds/teo-generations-together.png",
+        background:"teo-generations-together.png",
     },
 
     {
@@ -506,7 +506,7 @@ const segments = [
         title: "A CHANGE OF HEART",
         description: "Ramarao happily appreciates the youngsters and acknowledges the value of their technology.",
         visual: "❤️",
-        background:"assets/images/audio/backgrounds/50.png",
+        background:"50.png",
     },
 
     {
@@ -515,7 +515,7 @@ const segments = [
         title: "TWO GENERATIONS, ONE VICTORY",
         description: "Subbayya explains how the experience of the old generation and the speed of the new generation work together.",
         visual: "🌟",
-        background:"assets/images/audio/backgrounds/51.png",
+        background:"51.png",
     },
 
     {
@@ -524,7 +524,7 @@ const segments = [
         title: "THE FINAL PUNCHLINE",
         description: "Aravind delivers his humorous final line about the old diary and new IT.",
         visual: "😄",
-        background:"assets/images/audio/backgrounds/52.png",
+        background:"52.png",
     },
 
     {
@@ -533,7 +533,7 @@ const segments = [
         title: "THE FINAL MESSAGE",
         description: "Old generation experience and new generation ideas combine to create success.",
         visual: "🏆",
-        background:"assets/images/audio/backgrounds/53.png",
+        background:"53.png",
     },
 
 
