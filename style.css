@@ -1,0 +1,1777 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #03030d;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+#screen {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 20% 20%, #171044 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, #071d39 0%, transparent 40%),
+        #03030d;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    padding: 0 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 20;
+    background: rgba(0, 0, 0, 0.25);
+    border-bottom: 1px solid rgba(0, 225, 255, 0.15);
+}
+
+.brand {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.brand span {
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.event-label {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #9aa6c9;
+}
+
+/* CONTENT */
+
+#content {
+    position: absolute;
+    inset: 75px 0 75px 0;
+    overflow: hidden;
+}
+
+/* WELCOME / SCENE / ENDING */
+
+.title-screen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    background:
+        radial-gradient(circle, rgba(0, 234, 255, 0.12), transparent 55%);
+    animation: fadeIn 1s ease;
+}
+
+.title-screen h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(35px, 6vw, 85px);
+    letter-spacing: 5px;
+    color: white;
+    text-shadow:
+        0 0 10px #00eaff,
+        0 0 35px #0077ff;
+    animation: titleGlow 3s infinite alternate;
+}
+
+.title-screen p {
+    margin-top: 25px;
+    max-width: 850px;
+    color: #c6d8ff;
+    font-size: clamp(14px, 1.8vw, 23px);
+    letter-spacing: 3px;
+    line-height: 1.7;
+}
+
+/* CHARACTER INTRO */
+
+.intro {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #050511;
+    animation: fadeIn 0.8s ease;
+}
+
+.intro-background {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: slowZoom 12s ease-in-out infinite alternate;
+}
+
+.intro-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(2, 3, 15, 0.95) 0%,
+            rgba(2, 3, 15, 0.75) 45%,
+            rgba(2, 3, 15, 0.15) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(2, 3, 15, 0.75),
+            transparent 55%
+        );
+}
+
+.intro-content {
+    position: absolute;
+    left: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 65%;
+    z-index: 2;
+    animation: slideIn 1s ease;
+}
+
+.intro-label {
+    font-family: 'Orbitron', sans-serif;
+    color: #00eaff;
+    font-size: 13px;
+    letter-spacing: 6px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.real-name {
+    font-size: clamp(25px, 4vw, 55px);
+    font-weight: 600;
+    letter-spacing: 5px;
+    margin-bottom: 18px;
+    color: white;
+    text-shadow: 0 0 20px #00bfff;
+}
+
+.character-name {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(35px, 6vw, 85px);
+    font-weight: 800;
+    color: white;
+    letter-spacing: 4px;
+    text-shadow:
+        0 0 10px #00eaff,
+        0 0 30px #0077ff,
+        0 0 60px #7b00ff;
+    animation: nameReveal 1s ease;
+}
+
+.character-title {
+    margin-top: 20px;
+    color: #00eaff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(12px, 1.5vw, 19px);
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.character-description {
+    margin-top: 25px;
+    max-width: 650px;
+    color: #d2d9f5;
+    font-size: clamp(13px, 1.4vw, 18px);
+    line-height: 1.8;
+}
+
+/* PHOTO PLACEHOLDER */
+
+.photo-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        radial-gradient(circle, #17245c, #050511 70%);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    letter-spacing: 5px;
+    color: #00eaff;
+}
+
+/* VISUAL SLIDES */
+
+.visual-stage {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    padding: 40px;
+    animation: fadeIn 0.8s ease;
+}
+
+.visual-stage::before,
+.visual-stage::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.25;
+    animation: float 8s ease-in-out infinite alternate;
+}
+
+.visual-stage::before {
+    background: #006aff;
+    top: -150px;
+    left: -100px;
+}
+
+.visual-stage::after {
+    background: #a000ff;
+    bottom: -150px;
+    right: -100px;
+}
+
+.visual-grid {
+    position: absolute;
+    inset: 0;
+    opacity: 0.12;
+    background-image:
+        linear-gradient(rgba(0, 234, 255, 0.3) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 234, 255, 0.3) 1px, transparent 1px);
+    background-size: 45px 45px;
+    mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+
+
+.visual-icon {
+    position: relative;
+    z-index: 2;
+    font-size: clamp(65px, 9vw, 120px);
+    margin-bottom: 30px;
+    filter: drop-shadow(0 0 25px #00eaff);
+    animation: iconFloat 3s ease-in-out infinite;
+}
+
+.visual-title {
+    position: relative;
+    z-index: 2;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(28px, 5vw, 65px);
+    letter-spacing: 4px;
+    text-shadow: 0 0 25px #00eaff;
+    animation: slideIn 0.8s ease;
+}
+
+.visual-description {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    margin-top: 25px;
+    color: #c8d9ff;
+    font-size: clamp(14px, 1.8vw, 22px);
+    line-height: 1.8;
+}
+
+.visual-character {
+    position: relative;
+    z-index: 2;
+    margin-top: 30px;
+    color: #00eaff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 13px;
+    letter-spacing: 5px;
+}
+
+/* THEMES */
+
+.theme-village {
+    background: linear-gradient(135deg, #101a16, #080d12);
+}
+
+.theme-digital {
+    background: linear-gradient(135deg, #080b2b, #160b32);
+}
+
+.theme-farming {
+    background: linear-gradient(135deg, #102515, #07130d);
+}
+
+.theme-comedy {
+    background: linear-gradient(135deg, #24120c, #160b25);
+}
+
+.theme-victory {
+    background: linear-gradient(135deg, #20120a, #160b30);
+}
+
+/* BOTTOM BAR */
+
+.bottom-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 75px;
+    padding: 12px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    z-index: 20;
+    background: rgba(0, 0, 0, 0.55);
+    border-top: 1px solid rgba(0, 234, 255, 0.2);
+    backdrop-filter: blur(15px);
+}
+
+.presentation-info {
+    color: #9ba9c8;
+    font-size: 10px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.live-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: #00ff9d;
+    box-shadow: 0 0 12px #00ff9d;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 11px 17px;
+    border: 1px solid rgba(0, 234, 255, 0.45);
+    border-radius: 5px;
+    background: rgba(0, 234, 255, 0.06);
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+    background: #00cfff;
+    color: #02030c;
+    box-shadow: 0 0 20px #00cfff;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+#slideCount {
+    color: #00eaff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translate(-40px, -50%);
+    }
+    to {
+        opacity: 1;
+        transform: translate(0, -50%);
+    }
+}
+
+@keyframes nameReveal {
+    from {
+        opacity: 0;
+        letter-spacing: 15px;
+        filter: blur(10px);
+    }
+    to {
+        opacity: 1;
+        letter-spacing: 4px;
+        filter: blur(0);
+    }
+}
+
+@keyframes titleGlow {
+    from {
+        text-shadow: 0 0 10px #00eaff;
+    }
+    to {
+        text-shadow: 0 0 35px #00eaff, 0 0 60px #7b00ff;
+    }
+}
+
+@keyframes slowZoom {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.08);
+    }
+}
+
+@keyframes iconFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes float {
+    from {
+        transform: translate(0, 0);
+    }
+    to {
+        transform: translate(40px, -30px);
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+    .top-bar {
+        padding: 0 18px;
+    }
+
+    .brand {
+        font-size: 14px;
+    }
+
+    .event-label {
+        font-size: 8px;
+    }
+
+    .bottom-bar {
+        padding: 10px;
+        flex-direction: column;
+    }
+
+    .controls {
+        gap: 5px;
+    }
+
+    button {
+        padding: 9px 10px;
+        font-size: 8px;
+    }
+
+    .intro-content {
+        width: 85%;
+        left: 7%;
+    }
+
+    .intro-overlay {
+        background: rgba(2, 3, 15, 0.75);
+    }
+}
+
+/* AKHIL SIGNATURE INTRO */
+
+.akhil-intro {
+    background: #02020c;
+}
+
+.akhil-intro .intro-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(2, 2, 18, 0.96),
+            rgba(5, 5, 30, 0.72),
+            rgba(2, 2, 18, 0.15)
+        );
+}
+
+.akhil-top-label {
+    color: #00eaff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 13px;
+    letter-spacing: 7px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 20px #00eaff;
+    animation: fadeIn 1s ease;
+}
+
+.akhil-intro .real-name {
+    color: #ffffff;
+    text-shadow: 0 0 20px #00aaff;
+}
+
+.akhil-intro .character-name {
+    color: #ffffff;
+    text-shadow:
+        0 0 10px #00eaff,
+        0 0 30px #0077ff,
+        0 0 60px #8a00ff;
+}
+
+.akhil-intro .character-title {
+    color: #00eaff;
+}
+
+.akhil-scan {
+    position: absolute;
+    top: -20%;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #00eaff;
+    box-shadow: 0 0 20px #00eaff;
+    opacity: 0.7;
+    animation: scanEffect 5s linear infinite;
+}
+
+.reveal-name {
+    animation: akhilReveal 1.2s ease forwards;
+}
+
+.reveal-title {
+    animation: titleAppear 1s ease forwards;
+}
+
+@keyframes scanEffect {
+    from {
+        top: -5%;
+    }
+    to {
+        top: 105%;
+    }
+}
+
+@keyframes akhilReveal {
+    0% {
+        opacity: 0;
+        letter-spacing: 20px;
+        filter: blur(15px);
+        transform: translateX(-40px);
+    }
+    100% {
+        opacity: 1;
+        letter-spacing: 4px;
+        filter: blur(0);
+        transform: translateX(0);
+    }
+}
+
+@keyframes titleAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+        letter-spacing: 12px;
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        letter-spacing: 5px;
+    }
+}
+
+/* SHOW THE COMPLETE CHARACTER PHOTO */
+
+.intro-background {
+    background-size: contain !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-color: #03030d;
+}
+
+/* GOVINDU - TRADITIONAL FARMER INTRO */
+
+.govindu-intro .intro-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(12, 20, 7, 0.88),
+            rgba(20, 30, 10, 0.45),
+            rgba(0, 0, 0, 0.12)
+        );
+}
+
+.govindu-intro .real-name {
+    color: #ffe6a0;
+    text-shadow: 0 0 20px #d69b35;
+}
+
+.govindu-intro .character-name {
+    color: #fff2c2;
+    text-shadow:
+        0 0 10px #d69b35,
+        0 0 30px #9c6b20;
+}
+
+.govindu-intro .character-title {
+    color: #f5c66b;
+    text-shadow: 0 0 15px #c28b30;
+}
+
+.govindu-intro .akhil-scan {
+    background: #f5c66b;
+    box-shadow: 0 0 20px #f5c66b;
+}
+
+.govindu-intro .intro-content {
+    animation: farmerReveal 1.2s ease;
+}
+
+@keyframes farmerReveal {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+        filter: blur(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-50%);
+        filter: blur(0);
+    }
+}
+
+/* RAMARAO - VOICE OF TRADITION */
+
+.ramarao-intro .intro-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(30, 15, 5, 0.92),
+            rgba(45, 25, 8, 0.60),
+            rgba(0, 0, 0, 0.15)
+        );
+}
+
+.ramarao-intro .real-name {
+    color: #ffe0a3;
+    text-shadow: 0 0 20px #c77b26;
+}
+
+.ramarao-intro .character-name {
+    color: #fff0ce;
+    text-shadow:
+        0 0 12px #ffb347,
+        0 0 35px #a85b17;
+}
+
+.ramarao-intro .character-title {
+    color: #ffbd69;
+    text-shadow: 0 0 15px #c77b26;
+}
+
+.ramarao-intro .intro-content {
+    animation: royalReveal 1.3s ease;
+}
+
+@keyframes royalReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+        filter: blur(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-50%);
+        filter: blur(0);
+    }
+}
+
+
+/* CHINTU - THE SOCIAL MEDIA STAR */
+
+.chintu-intro {
+    background: #10051d;
+}
+
+.chintu-intro .intro-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(22, 3, 30, 0.94),
+        rgba(65, 8, 75, 0.55),
+        rgba(0, 0, 0, 0.12)
+    );
+}
+
+.chintu-intro .real-name {
+    color: #ffb5f5;
+    text-shadow: 0 0 25px #ff00cc;
+}
+
+.chintu-intro .character-name {
+    color: white;
+    text-shadow:
+        0 0 12px #ff00cc,
+        0 0 35px #8a2be2,
+        0 0 65px #ff0080;
+}
+
+.chintu-intro .character-title {
+    color: #ff62df;
+    letter-spacing: 6px;
+}
+
+.chintu-intro .intro-content {
+    border-left: 4px solid #ff00cc;
+    padding-left: 30px;
+    animation: chintuEntry 1.2s ease;
+}
+
+.chintu-intro::before {
+    content: "♥ LIKE     ↗ SHARE     ● FOLLOW";
+    position: absolute;
+    right: 5%;
+    bottom: 12%;
+    color: rgba(255, 105, 220, 0.75);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 15px;
+    letter-spacing: 4px;
+    animation: socialFloat 3s ease-in-out infinite;
+}
+
+@keyframes chintuEntry {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+        filter: blur(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes socialFloat {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+    50% {
+        transform: translateY(-15px);
+        opacity: 1;
+    }
+}
+
+
+/* BUNNY - ESPORTS PLAYER */
+
+.bunny-intro {
+    background: #020b18;
+}
+
+.bunny-intro .intro-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 8, 25, 0.96),
+            rgba(0, 35, 65, 0.65),
+            rgba(0, 0, 0, 0.12)
+        );
+}
+
+.bunny-intro .real-name {
+    color: #a5fff5;
+    text-shadow: 0 0 25px #00ffcc;
+}
+
+.bunny-intro .character-name {
+    color: #ffffff;
+    text-shadow:
+        0 0 12px #00ffcc,
+        0 0 35px #0077ff,
+        0 0 65px #00ff88;
+}
+
+.bunny-intro .character-title {
+    color: #00ffc8;
+    letter-spacing: 7px;
+}
+
+.bunny-intro .intro-content {
+    border-left: 4px solid #00ffc8;
+    padding-left: 30px;
+    animation: bunnyEntry 1s ease;
+}
+
+.bunny-intro::before {
+    content: "PLAYER 01   |   READY TO PLAY   |   LEVEL UP";
+    position: absolute;
+    right: 4%;
+    bottom: 12%;
+    color: rgba(0, 255, 200, 0.7);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    animation: gamingPulse 2s infinite alternate;
+}
+
+@keyframes bunnyEntry {
+    from {
+        opacity: 0;
+        transform: translateX(70px);
+        filter: blur(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes gamingPulse {
+    from {
+        opacity: 0.3;
+        text-shadow: 0 0 5px #00ffc8;
+    }
+    to {
+        opacity: 1;
+        text-shadow: 0 0 20px #00ffc8;
+    }
+}
+
+/* SURI BABU - THE DISCIPLINED FATHER */
+
+.suri babu-intro {
+    background: #07101f;
+}
+
+.suribabu-intro .intro-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 12, 30, 0.96),
+            rgba(15, 35, 65, 0.65),
+            rgba(0, 0, 0, 0.12)
+        );
+}
+
+.suribabu-intro .real-name {
+    color: #d9eaff;
+    text-shadow: 0 0 20px #7bbcff;
+}
+
+.suribabu-intro .character-name {
+    color: #ffffff;
+    text-shadow:
+        0 0 12px #7bbcff,
+        0 0 35px #2768b8;
+}
+
+.suribabu-intro .character-title {
+    color: #91caff;
+    letter-spacing: 7px;
+}
+
+.suribabu-intro .intro-content {
+    border-left: 4px solid #91caff;
+    padding-left: 30px;
+    animation: fatherEntry 1.2s ease;
+}
+
+.suribabu-intro::before {
+    content: "DISCIPLINE  •  EDUCATION  •  RESPONSIBILITY";
+    position: absolute;
+    right: 4%;
+    bottom: 12%;
+    color: rgba(160, 205, 255, 0.7);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+@keyframes fatherEntry {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+        filter: blur(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-50%);
+        filter: blur(0);
+    }
+
+}
+
+/* SUBBAYYA - VILLAGE TRADITIONALIST */
+
+.subbayya-intro {
+    background: #1b1007;
+}
+
+.subbayya-intro .intro-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(30, 17, 5, 0.96),
+        rgba(83, 53, 17, 0.62),
+        rgba(0, 0, 0, 0.12)
+    );
+}
+
+.subbayya-intro .real-name {
+    color: #ffe3a3;
+    text-shadow: 0 0 25px #d89a3c;
+}
+
+.subbayya-intro .character-name {
+    color: #fff2d2;
+    text-shadow:
+        0 0 12px #ffbd59,
+        0 0 35px #a56a19,
+        0 0 60px #70400c;
+}
+
+.subbayya-intro .character-title {
+    color: #e9b65e;
+    letter-spacing: 6px;
+}
+
+.subbayya-intro .intro-content {
+    border-left: 5px solid #c18a35;
+    padding-left: 30px;
+    animation: subbayyaEntry 1.3s ease;
+}
+
+.subbayya-intro::before {
+    content: "WISDOM  •  EXPERIENCE  •  TRADITION";
+    position: absolute;
+    right: 4%;
+    bottom: 12%;
+    color: rgba(255, 205, 130, 0.75);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+@keyframes subbayyaEntry {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+        filter: blur(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-50%);
+        filter: blur(0);
+    }
+}
+
+/* MANOJ - AGRI-TECH INNOVATOR */
+
+.manoj-intro {
+    background: #06180d;
+}
+
+.manoj-intro .intro-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(3, 24, 10, 0.96),
+        rgba(9, 65, 30, 0.62),
+        rgba(0, 0, 0, 0.12)
+    );
+}
+
+.manoj-intro .real-name {
+    color: #c4ffb0;
+    text-shadow: 0 0 25px #43ff65;
+}
+
+.manoj-intro .character-name {
+    color: #ffffff;
+    text-shadow:
+        0 0 12px #43ff65,
+        0 0 35px #00b85a,
+        0 0 65px #00eaff;
+}
+
+.manoj-intro .character-title {
+    color: #69ff9a;
+    letter-spacing: 6px;
+}
+
+.manoj-intro .intro-content {
+    border-left: 5px solid #43ff65;
+    padding-left: 30px;
+    animation: manojEntry 1.2s ease;
+}
+
+.manoj-intro::before {
+    content: "SMART FARMING  •  DRONES  •  INNOVATION";
+    position: absolute;
+    right: 4%;
+    bottom: 12%;
+    color: rgba(105, 255, 154, 0.8);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+@keyframes manojEntry {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+        filter: blur(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+        filter: blur(0);
+    }
+}
+
+/* VASU - DIGITAL VISIONARY */
+
+.vasu-intro {
+    background: #09051b;
+}
+
+.vasu-intro .intro-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(12, 5, 35, 0.96),
+        rgba(48, 15, 90, 0.65),
+        rgba(0, 0, 0, 0.12)
+    );
+}
+
+.vasu-intro .real-name {
+    color: #d8c2ff;
+    text-shadow: 0 0 25px #a855ff;
+}
+
+.vasu-intro .character-name {
+    color: #ffffff;
+    text-shadow:
+        0 0 12px #a855ff,
+        0 0 35px #6b35ff,
+        0 0 65px #00eaff;
+}
+
+.vasu-intro .character-title {
+    color: #c18aff;
+    letter-spacing: 7px;
+}
+
+.vasu-intro .intro-content {
+    border-left: 5px solid #a855ff;
+    padding-left: 30px;
+    animation: vasuEntry 1.2s ease;
+}
+
+.vasu-intro::before {
+    content: "IDEAS  •  DIGITAL WORLD  •  FUTURE";
+    position: absolute;
+    right: 4%;
+    bottom: 12%;
+    color: rgba(190, 140, 255, 0.8);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+@keyframes vasuEntry {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+        filter: blur(10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0);
+    }
+}
+
+/* KIRAN — THE CODING MIND */
+.kiran-intro {
+    background: linear-gradient(135deg, #020b0a, #061c20, #02030b);
+}
+
+.kiran-intro .intro-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(0, 10, 10, 0.94),
+        rgba(0, 20, 25, 0.65),
+        rgba(0, 0, 0, 0.2)
+    );
+}
+
+.kiran-intro .real-name {
+    color: #baffdf;
+    text-shadow: 0 0 15px #00ff9d;
+}
+
+.kiran-intro .character-name {
+    color: #00ffc3;
+    text-shadow:
+        0 0 10px #00ffc3,
+        0 0 30px #00aaff,
+        0 0 60px #00ff9d;
+    letter-spacing: 8px;
+}
+
+.kiran-intro .character-title {
+    color: #55dfff;
+    letter-spacing: 5px;
+}
+
+.kiran-intro .intro-content {
+    border-left: 4px solid #00ffc3;
+    padding-left: 28px;
+    animation: kiranEntry 1.2s ease;
+}
+
+.kiran-intro::before {
+    content: "</>  CODE • CREATE • INNOVATE";
+    position: absolute;
+    top: 18%;
+    right: 7%;
+    color: #00ffc3;
+    font-family: monospace;
+    font-size: 18px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 15px #00ffc3;
+    animation: codePulse 2s infinite alternate;
+}
+
+@keyframes kiranEntry {
+    from {
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes codePulse {
+    from { opacity: 0.35; }
+    to { opacity: 1; }
+}
+
+/* RANGADU — THE MESSENGER */
+.rangadu-intro {
+    background: linear-gradient(135deg, #1b0803, #48200a, #100602);
+}
+
+.rangadu-intro .intro-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(20, 5, 0, 0.95),
+        rgba(65, 20, 0, 0.65),
+        rgba(0, 0, 0, 0.2)
+    );
+}
+
+.rangadu-intro .real-name {
+    color: #ffe0a3;
+    text-shadow: 0 0 16px #ff9d32;
+}
+
+.rangadu-intro .character-name {
+    color: #ffb347;
+    text-shadow:
+        0 0 12px #ff8c00,
+        0 0 30px #ff4500;
+    letter-spacing: 7px;
+}
+
+.rangadu-intro .character-title {
+    color: #ffe0a3;
+    letter-spacing: 5px;
+}
+
+.rangadu-intro .intro-content {
+    border-left: 4px solid #ff9d32;
+    padding-left: 28px;
+    animation: rangaduEntry 1.2s ease;
+}
+
+.rangadu-intro::before {
+    content: "📢  VILLAGE NEWS • BREAKING UPDATE";
+    position: absolute;
+    top: 18%;
+    right: 6%;
+    color: #ffc36b;
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px #ff8c00;
+    animation: rangaduPulse 1.5s infinite alternate;
+}
+
+@keyframes rangaduEntry {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rangaduPulse {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* NARAYANA — THE OLD-TIME STORYTELLER */
+.narayana-intro {
+    background: linear-gradient(135deg, #160d06, #493019, #100b06);
+}
+
+.narayana-intro .intro-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(15, 8, 2, 0.95),
+        rgba(55, 32, 10, 0.7),
+        rgba(0, 0, 0, 0.2)
+    );
+}
+
+.narayana-intro .real-name {
+    color: #f5d6a0;
+    text-shadow: 0 0 15px #c58b45;
+}
+
+.narayana-intro .character-name {
+    color: #e8b66e;
+    text-shadow:
+        0 0 12px #d08a35,
+        0 0 30px #8b4513;
+    letter-spacing: 7px;
+}
+
+.narayana-intro .character-title {
+    color: #f0c98d;
+    letter-spacing: 4px;
+}
+
+.narayana-intro .intro-content {
+    border-left: 4px solid #c58b45;
+    padding-left: 28px;
+    animation: narayanaEntry 1.4s ease;
+}
+
+.narayana-intro::before {
+    content: "THE OLD DAYS • STORIES • WISDOM";
+    position: absolute;
+    top: 18%;
+    right: 6%;
+    color: #e8b66e;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px #b87333;
+    animation: narayanaGlow 2s infinite alternate;
+}
+
+@keyframes narayanaEntry {
+    from {
+        opacity: 0;
+        transform: translateX(-60px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+@keyframes narayanaGlow {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* ARAVIND — THE COMEDY INTERRUPTER */
+.aravind-intro {
+    background: linear-gradient(135deg, #1b0710, #42102b, #12051c);
+}
+
+.aravind-intro .intro-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(20, 3, 15, 0.94),
+        rgba(65, 8, 40, 0.65),
+        rgba(0, 0, 0, 0.2)
+    );
+}
+
+.aravind-intro .real-name {
+    color: #ffe4a3;
+    text-shadow: 0 0 15px #ff9d00;
+}
+
+.aravind-intro .character-name {
+    color: #ffcf4a;
+    text-shadow:
+        0 0 12px #ff8c00,
+        0 0 30px #ff1493,
+        0 0 55px #ff8c00;
+    letter-spacing: 7px;
+}
+
+.aravind-intro .character-title {
+    color: #ff8ed1;
+    letter-spacing: 4px;
+}
+
+.aravind-intro .intro-content {
+    border-left: 4px solid #ffcf4a;
+    padding-left: 28px;
+    animation: aravindEntry 0.9s cubic-bezier(.2,.8,.2,1);
+}
+
+.aravind-intro::before {
+    content: "BOOM! • LOL! • HERE COMES TROUBLE!";
+    position: absolute;
+    top: 18%;
+    right: 6%;
+    color: #ffcf4a;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px #ff1493;
+    animation: aravindBounce 1s infinite alternate;
+}
+
+@keyframes aravindEntry {
+    from {
+        opacity: 0;
+        transform: scale(0.7) rotate(-4deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes aravindBounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-9px); }
+}
+
+
+/* CHALAPATHI — THE VILLAGE POWER */
+
+.chalapathi-intro {
+    background: linear-gradient(120deg, #160606, #3b1010, #090303);
+}
+
+.chalapathi-intro .intro-overlay {
+    background:
+        radial-gradient(circle at 75% 45%, rgba(180, 30, 20, 0.25), transparent 35%),
+        linear-gradient(90deg, rgba(10, 0, 0, 0.96), rgba(45, 5, 5, 0.7), rgba(0, 0, 0, 0.2));
+}
+
+.chalapathi-intro .real-name {
+    color: #ffe6b0;
+    text-shadow: 0 0 18px #d69b42;
+}
+
+.chalapathi-intro .character-name {
+    color: #ffd27a;
+    text-shadow:
+        0 0 12px #ffb000,
+        0 0 35px #c03916,
+        0 0 65px #ff3c20;
+    letter-spacing: 8px;
+}
+
+.chalapathi-intro .character-title {
+    color: #ff7770;
+    letter-spacing: 5px;
+}
+
+.chalapathi-intro .intro-content {
+    border-left: 5px solid #d69b42;
+    padding-left: 30px;
+    animation: chalapathiReveal 1.3s ease;
+}
+
+.chalapathi-intro::before {
+    content: "THE LEDGER • THE AUTHORITY • THE VILLAGE";
+    position: absolute;
+    top: 18%;
+    right: 6%;
+    color: #ffbd69;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px #ff5a36;
+    animation: chalapathiGlow 2s infinite alternate;
+}
+
+@keyframes chalapathiReveal {
+    from {
+        opacity: 0;
+        transform: translateY(55px) scale(0.94);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes chalapathiGlow {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* FIX: FULL-SCREEN BACKGROUND IMAGES */
+
+.title-screen,
+.visual-stage {
+    width: 100%;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+/* =================================
+   SCENE 2 — CYBER CRISIS TITLE
+   ================================= */
+
+.cyber-title-screen {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.cyber-title-screen .title-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    animation: cyberZoom 1.2s ease both;
+}
+
+.cyber-title-screen .eyebrow {
+    color: #ff4444;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px red;
+    animation: warningPulse 1.2s infinite alternate;
+}
+
+.cyber-title-screen h1 {
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(42px, 6vw, 85px);
+    text-shadow: 0 0 20px #ff1744;
+    animation: cyberGlitch 3s infinite;
+}
+
+.cyber-title-screen .cyber-highlight {
+    display: block;
+    color: #ff3030;
+    margin-top: 20px;
+    text-shadow:
+        0 0 10px red,
+        0 0 30px #ff1744,
+        0 0 60px #ff0000;
+    animation: cyberReveal 1.5s ease both;
+}
+
+.cyber-title-screen .subtitle {
+    color: #d9eaff;
+    letter-spacing: 3px;
+    animation: cyberFade 2s ease both;
+}
+
+.cyber-flash {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: rgba(255, 0, 0, 0.35);
+    animation: redFlash 1.2s ease forwards;
+}
+
+.cyber-scanline {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        transparent 0px,
+        transparent 4px,
+        rgba(255, 40, 40, 0.08) 5px
+    );
+    opacity: 0.6;
+}
+
+@keyframes cyberZoom {
+    from {
+        opacity: 0;
+        transform: scale(1.3);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes cyberReveal {
+    from {
+        opacity: 0;
+        letter-spacing: 15px;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        letter-spacing: 3px;
+        transform: translateY(0);
+    }
+}
+
+@keyframes cyberFade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes warningPulse {
+    from {
+        opacity: 0.5;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes cyberGlitch {
+    0%, 90%, 100% {
+        transform: translateX(0);
+    }
+    92% {
+        transform: translateX(-4px);
+    }
+    94% {
+        transform: translateX(4px);
+    }
+    96% {
+        transform: translateX(-2px);
+    }
+}
+
+@keyframes redFlash {
+    0% {
+        opacity: 0.9;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+/* =================================
+   RANGADU — EMERGENCY ENTRANCE
+   ================================= */
+
+.theme-digital .visual-stage {
+    position: relative;
+}
+
+.rangadu-arrival .visual-main {
+    animation: rangaduEntrance 1.2s ease both;
+}
+
+.rangadu-arrival .visual-symbol {
+    color: #ff3030;
+    font-size: 100px;
+    text-shadow: 0 0 25px red, 0 0 55px #ff1744;
+    animation: emergencyPulse 0.8s infinite alternate;
+}
+
+.rangadu-arrival .visual-heading {
+    color: #ffffff;
+    font-size: clamp(40px, 6vw, 85px);
+    text-shadow: 0 0 20px red, 0 0 45px #ff1744;
+    animation: emergencyText 1.5s ease both;
+}
+
+.rangadu-arrival .visual-description {
+    color: #ffffff;
+    font-size: 22px;
+}
+
+@keyframes rangaduEntrance {
+    from {
+        opacity: 0;
+        transform: translateX(-180px) scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+@keyframes emergencyPulse {
+    from {
+        opacity: 0.55;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.12);
+    }
+}
+
+@keyframes emergencyText {
+    0% {
+        opacity: 0;
+        letter-spacing: 15px;
+    }
+    100% {
+        opacity: 1;
+        letter-spacing: 3px;
+    }
+}
+
+/* =================================
+   ₹10 LAKHS MISSING — MONEY CRISIS
+   ================================= */
+
+.money-crisis .visual-main {
+    animation: moneyReveal 1.2s ease both;
+}
+
+.money-crisis .visual-symbol {
+    color: #ff3030;
+    font-size: clamp(75px, 10vw, 140px);
+    font-weight: 900;
+    text-shadow: 0 0 20px red, 0 0 55px #ff1744;
+    animation: moneyPulse 0.8s infinite alternate;
+}
+
+.money-crisis .visual-heading {
+    color: #ff3333;
+    font-size: clamp(38px, 6vw, 82px);
+    text-shadow: 0 0 20px red, 0 0 45px #ff1744;
+    animation: moneyGlitch 2s infinite;
+}
+
+.money-crisis .visual-description {
+    color: #ffffff;
+    font-size: 22px;
+    text-shadow: 0 2px 8px #000;
+}
+
+.money-crisis .visual-line {
+    background: #ff3030;
+    box-shadow: 0 0 15px red;
+}
+
+@keyframes moneyReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.65);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes moneyPulse {
+    from {
+        transform: scale(0.9);
+        text-shadow: 0 0 10px red;
+    }
+    to {
+        transform: scale(1.12);
+        text-shadow: 0 0 30px red, 0 0 70px #ff1744;
+    }
+}
+
+@keyframes moneyGlitch {
+    0%, 90%, 100% {
+        transform: translateX(0);
+    }
+    92% {
+        transform: translateX(-4px);
+    }
+    94% {
+        transform: translateX(4px);
+    }
+    96% {
+        transform: translateX(0);
+    }
+}
+.slide-navigator {
+    background: #10152d;
+    color: #00eaff;
+    border: 1px solid #00eaff;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    max-width: 260px;
+    outline: none;
+}
+
+.slide-navigator option {
+    background: #10152d;
+    color: white;
+}
