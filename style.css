@@ -514,15 +514,18 @@ button:disabled {
         font-size: 8px;
     }
 
-    .bottom-bar {
-        padding: 10px;
-        flex-direction: column;
-    }
+.bottom-bar {
+    top: 75px;
+    bottom: auto;
+    min-height: 88px;
+    padding: 8px 10px;
+    flex-direction: column;
+    gap: 6px;
+}
 
-    .controls {
-        gap: 5px;
-    }
-
+#content {
+    inset: 165px 0 0 0;
+}
     button {
         padding: 9px 10px;
         font-size: 8px;
@@ -1785,4 +1788,16 @@ button:disabled {
 .slide-navigator option {
     background: #10152d;
     color: white;
+}
+/* KEEP PRESENTATION CONTROLS VISIBLE */
+.bottom-bar,
+.bottom-bar .controls,
+.bottom-bar button,
+.bottom-bar select {
+    visibility: visible;
+    opacity: 1;
+}
+
+.bottom-bar {
+    pointer-events: auto;
 }
