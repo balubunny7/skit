@@ -545,7 +545,7 @@ const segments = [
         highlight: "కలిస్తే యువతరం!",
         subtitle: "OLD GENERATION EXPERIENCE + NEW GENERATION IDEAS",
         description: "All fourteen characters come together for the final group photograph.",
-        background:"9.png"
+        background:"9.jpeg"
        
     },
 
