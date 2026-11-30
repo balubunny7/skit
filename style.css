@@ -62,23 +62,12 @@ body {
     color: #9aa6c9;
 }
 
-/* TOP PRESENTATION CONTROLS */
-.bottom-bar {
+/* CONTENT */
+
+#content {
     position: absolute;
-    top: 75px;
-    bottom: auto;
-    left: 0;
-    width: 100%;
-    min-height: 70px;
-    padding: 10px 24px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    z-index: 1000;
-    background: rgba(0, 0, 0, 0.88);
-    border-bottom: 1px solid rgba(0, 234, 255, 0.35);
-    backdrop-filter: blur(15px);
+    inset: 145px 0 0 0;
+    overflow: hidden;
 }
 
 /* WELCOME / SCENE / ENDING */
@@ -279,8 +268,6 @@ body {
     mask-image: linear-gradient(to bottom, black, transparent);
 }
 
-
-
 .visual-icon {
     position: relative;
     z-index: 2;
@@ -342,22 +329,23 @@ body {
     background: linear-gradient(135deg, #20120a, #160b30);
 }
 
-/* BOTTOM BAR */
+/* TOP PRESENTATION CONTROLS */
 
 .bottom-bar {
     position: absolute;
-    bottom: 0;
+    top: 75px;
+    bottom: auto;
     left: 0;
     width: 100%;
-    min-height: 75px;
-    padding: 12px 35px;
+    min-height: 70px;
+    padding: 10px 24px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 15px;
-    z-index: 20;
-    background: rgba(0, 0, 0, 0.55);
-    border-top: 1px solid rgba(0, 234, 255, 0.2);
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.88);
+    border-bottom: 1px solid rgba(0, 234, 255, 0.35);
     backdrop-filter: blur(15px);
 }
 
@@ -514,18 +502,23 @@ button:disabled {
         font-size: 8px;
     }
 
-.bottom-bar {
-    top: 75px;
-    bottom: auto;
-    min-height: 88px;
-    padding: 8px 10px;
-    flex-direction: column;
-    gap: 6px;
-}
+    .bottom-bar {
+        top: 75px;
+        bottom: auto;
+        min-height: 88px;
+        padding: 8px 10px;
+        flex-direction: column;
+        gap: 6px;
+    }
 
-#content {
-    inset: 165px 0 0 0;
-}
+    #content {
+        inset: 165px 0 0 0;
+    }
+
+    .controls {
+        gap: 5px;
+    }
+
     button {
         padding: 9px 10px;
         font-size: 8px;
@@ -747,7 +740,6 @@ button:disabled {
     }
 }
 
-
 /* CHINTU - THE SOCIAL MEDIA STAR */
 
 .chintu-intro {
@@ -822,7 +814,6 @@ button:disabled {
         opacity: 1;
     }
 }
-
 
 /* BUNNY - ESPORTS PLAYER */
 
@@ -961,7 +952,6 @@ button:disabled {
         transform: translateY(-50%);
         filter: blur(0);
     }
-
 }
 
 /* SUBBAYYA - VILLAGE TRADITIONALIST */
@@ -1154,6 +1144,7 @@ button:disabled {
 }
 
 /* KIRAN — THE CODING MIND */
+
 .kiran-intro {
     background: linear-gradient(135deg, #020b0a, #061c20, #02030b);
 }
@@ -1222,6 +1213,7 @@ button:disabled {
 }
 
 /* RANGADU — THE MESSENGER */
+
 .rangadu-intro {
     background: linear-gradient(135deg, #1b0803, #48200a, #100602);
 }
@@ -1288,6 +1280,7 @@ button:disabled {
 }
 
 /* NARAYANA — THE OLD-TIME STORYTELLER */
+
 .narayana-intro {
     background: linear-gradient(135deg, #160d06, #493019, #100b06);
 }
@@ -1355,6 +1348,7 @@ button:disabled {
 }
 
 /* ARAVIND — THE COMEDY INTERRUPTER */
+
 .aravind-intro {
     background: linear-gradient(135deg, #1b0710, #42102b, #12051c);
 }
@@ -1422,7 +1416,6 @@ button:disabled {
     to { transform: translateY(-9px); }
 }
 
-
 /* CHALAPATHI — THE VILLAGE POWER */
 
 .chalapathi-intro {
@@ -1489,7 +1482,10 @@ button:disabled {
     to { opacity: 1; }
 }
 
-/* FIX: FULL-SCREEN BACKGROUND IMAGES */
+
+/* =================================
+   FIX: FULL-SCREEN BACKGROUND IMAGES
+   ================================= */
 
 .title-screen,
 .visual-stage {
@@ -1597,21 +1593,13 @@ button:disabled {
 }
 
 @keyframes cyberFade {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
 
 @keyframes warningPulse {
-    from {
-        opacity: 0.5;
-    }
-    to {
-        opacity: 1;
-    }
+    from { opacity: 0.5; }
+    to { opacity: 1; }
 }
 
 @keyframes cyberGlitch {
@@ -1630,12 +1618,8 @@ button:disabled {
 }
 
 @keyframes redFlash {
-    0% {
-        opacity: 0.9;
-    }
-    100% {
-        opacity: 0;
-    }
+    0% { opacity: 0.9; }
+    100% { opacity: 0; }
 }
 
 /* =================================
@@ -1772,6 +1756,9 @@ button:disabled {
         transform: translateX(0);
     }
 }
+
+/* SLIDE NAVIGATOR */
+
 .slide-navigator {
     background: #10152d;
     color: #00eaff;
@@ -1789,15 +1776,121 @@ button:disabled {
     background: #10152d;
     color: white;
 }
-/* KEEP PRESENTATION CONTROLS VISIBLE */
+
+/* =================================
+   FINAL PANEL BOARD CONTROL FIX
+   CONTROLS AT THE TOP
+   ================================= */
+
+.bottom-bar {
+    position: absolute !important;
+    top: 75px !important;
+    bottom: auto !important;
+    left: 0 !important;
+    right: 0 !important;
+
+    width: 100%;
+    min-height: 70px;
+    padding: 10px 24px;
+    box-sizing: border-box;
+
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    z-index: 1000 !important;
+    background: rgba(5, 5, 20, 0.94);
+    border-bottom: 1px solid rgba(0, 234, 255, 0.35);
+
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+.bottom-bar .controls {
+    position: static !important;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    width: auto;
+    padding: 0;
+    background: transparent;
+
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.bottom-bar button,
+.bottom-bar select {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+/* Keep the presentation content below the controls */
+
+#content {
+    inset: 145px 0 0 0;
+}
+
+/* Larger panel boards */
+
+@media screen and (min-width: 1200px) {
+    .bottom-bar button,
+    .bottom-bar select {
+        font-size: 18px;
+        padding: 12px 20px;
+    }
+}
+
+/* Mobile and smaller screens */
+
+@media screen and (max-width: 750px) {
+    .bottom-bar {
+        top: 75px !important;
+        bottom: auto !important;
+        min-height: 88px;
+        padding: 8px 10px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .bottom-bar .controls {
+        position: static !important;
+        width: 100%;
+        gap: 5px;
+        justify-content: center;
+    }
+
+    .bottom-bar button,
+    .bottom-bar select {
+        padding: 9px 10px;
+        font-size: 8px;
+    }
+
+    #content {
+        inset: 165px 0 0 0;
+    }
+}
+
+/* FINAL VISIBILITY OVERRIDE */
+
 .bottom-bar,
 .bottom-bar .controls,
 .bottom-bar button,
 .bottom-bar select {
-    visibility: visible;
-    opacity: 1;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
 
 .bottom-bar {
-    pointer-events: auto;
+    pointer-events: auto !important;
 }
+
