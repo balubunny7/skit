@@ -354,7 +354,7 @@ const segments = [
         title: "CAN YOU REALLY DO IT?",
         description: "The father questions whether the youngsters understand banking.",
         visual: "❓",
-        background:"/generation-challenge.png",
+        background:"generation-challenge.png",
     },
 
     /* VASU */
