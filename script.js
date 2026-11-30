@@ -280,9 +280,9 @@ const segments = [
     {
         type: "intro",
         character: "RANGADU",
-        realName: "D.Yeswanth",
+        realName: "DHANA KRISHNA RAJU ",
         title: "THE MESSENGER",
-        photo: "rangadu.jpeg",
+        photo: "7.jpeg",
         description: "The village worker who carries information between generations"
     },
 
@@ -544,8 +544,10 @@ const segments = [
         title: "THE OLD AND NEW GENERATION",
         highlight: "కలిస్తే యువతరం!",
         subtitle: "OLD GENERATION EXPERIENCE + NEW GENERATION IDEAS",
-        description: "All fourteen characters come together for the final group photograph."
-    }
+        description: "All fourteen characters come together for the final group photograph.",
+        background:"9.png"
+       
+    },
 
 ];
 segments.forEach((slide, index) => {
