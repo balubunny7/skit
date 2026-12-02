@@ -87,9 +87,9 @@ const segments = [
     {
         type: "intro",
         character: "SURI BABU",
-        realName: "",
+        realName: "P.Navaneeth",
         title: "THE DISCIPLINED FATHER",
-        photo: "",
+        photo: "23.jpeg",
         description: "A father who values education, employment and marks"
     },
 
@@ -149,7 +149,7 @@ const segments = [
         character: "MANOJ",
         realName: "Viswas",
         title: "THE AGRI-TECH INNOVATOR",
-        photo: "",
+        photo: "35.jpeg",
         description: "An agriculture graduate interested in modern farming"
     },
 
@@ -189,7 +189,7 @@ const segments = [
         character: "NARAYANA",
         realName: "Jaswanth",
         title: "THE OLD-TIME STORYTELLER",
-        photo: "",
+        photo: "18.jpeg",
         description: "A friend of the village elders who remembers the old days"
     },
 
@@ -364,7 +364,7 @@ const segments = [
         character: "VASU",
         realName: "FINNY MARCUS",
         title: "THE DIGITAL VISIONARY",
-        photo: "",
+        photo: "10.jpeg",
         description: "A youngster with YouTube and startup ideas"
     },
 
